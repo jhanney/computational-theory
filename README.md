@@ -3,6 +3,7 @@
 Assessment repository for the Computational Theory module (Winter 26/27), completed as part of the BSc in Computing at Atlantic Technological University (ATU).
 
 The assessment focuses on the [Secure Hash Standard (FIPS 180-4)](https://doi.org/10.6028/NIST.FIPS.180-4), building up a from-scratch implementation of SHA-256 in Python and NumPy, one problem at a time.
+The finished `sha256(msg)` function is tested against Python's built-in `hashlib.sha256` and NIST's published example values.
 
 ## Contents
 
@@ -55,9 +56,15 @@ The notebook is organised into the following problems, each under its own level-
 5. The SHA-256 compression function
 6. Complete SHA-256
 
+The notebook ends with a short conclusion summarising the implementation and how it was tested.
+
 ## Issues
 [GitHub Issues](https://github.com/jhanney/computational-theory/issues) is used to track progress of each problem addressed throughout the notebook, with each main problem having its own parent issue and sub-issues each being closed on completion.
 
 ## References
 
 References used throughout the notebook are cited inline, with full links provided in context.
+
+---
+
+## End
